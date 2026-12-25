@@ -1,0 +1,15 @@
+18:51:25.830 INFO  [main] FolderQuerySource -- Indexing folder HOME/trigraph/benchmark/results/iguana/wgpb4-iguana-s3/blazegraph/queries.
+18:51:25.839 INFO  [main] FileCachingQueryList -- Reading queries from the source with the hash code 531471322 into memory.
+18:51:25.962 INFO  [main] Suite -- Task/stresstest 0  starting.
+18:51:34.084 INFO  [pool-1-thread-1] SPARQLProtocolWorker -- [SPARQLProtocolWorker-0]	:: Completed 1 out of 1 querymixes.
+18:51:38.870 INFO  [pool-2-thread-1] SPARQLProtocolWorker -- [SPARQLProtocolWorker-0]	:: Completed 1 out of 10 querymixes.
+18:51:43.533 INFO  [pool-2-thread-1] SPARQLProtocolWorker -- [SPARQLProtocolWorker-0]	:: Completed 2 out of 10 querymixes.
+18:51:48.136 INFO  [pool-2-thread-1] SPARQLProtocolWorker -- [SPARQLProtocolWorker-0]	:: Completed 3 out of 10 querymixes.
+18:51:52.927 INFO  [pool-2-thread-1] SPARQLProtocolWorker -- [SPARQLProtocolWorker-0]	:: Completed 4 out of 10 querymixes.
+18:51:57.550 INFO  [pool-2-thread-1] SPARQLProtocolWorker -- [SPARQLProtocolWorker-0]	:: Completed 5 out of 10 querymixes.
+18:52:02.286 INFO  [pool-2-thread-1] SPARQLProtocolWorker -- [SPARQLProtocolWorker-0]	:: Completed 6 out of 10 querymixes.
+18:52:06.980 INFO  [pool-2-thread-1] SPARQLProtocolWorker -- [SPARQLProtocolWorker-0]	:: Completed 7 out of 10 querymixes.
+18:52:11.514 INFO  [pool-2-thread-1] SPARQLProtocolWorker -- [SPARQLProtocolWorker-0]	:: Completed 8 out of 10 querymixes.
+18:52:16.030 INFO  [pool-2-thread-1] SPARQLProtocolWorker -- [SPARQLProtocolWorker-0]	:: Completed 9 out of 10 querymixes.
+18:52:20.436 INFO  [pool-2-thread-1] SPARQLProtocolWorker -- [SPARQLProtocolWorker-0]	:: Completed 10 out of 10 querymixes.
+18:52:28.636 INFO  [main] Suite -- Task/stresstest 0  finished.

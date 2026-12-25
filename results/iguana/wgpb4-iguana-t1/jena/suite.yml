@@ -1,0 +1,39 @@
+datasets:
+  - name: "data"
+connections:
+  - name: "jena"
+    endpoint: "http://localhost:3030/ds/sparql"
+    dataset: "data"
+tasks:
+  - type: stresstest
+    warmupWorkers:
+      - type: SPARQLProtocolWorker
+        number: 1
+        queries:
+          path: "HOME/trigraph/benchmark/results/iguana/wgpb4-iguana-t1/jena/queries"
+          format: "folder"
+          order: "linear"
+        timeout: 30s
+        connection: "jena"
+        requestType: post url-enc query
+        acceptHeader: "application/sparql-results+json"
+        parseResults: false
+        completionTarget:
+          number: 1
+    workers:
+      - type: SPARQLProtocolWorker
+        number: 1
+        queries:
+          path: "HOME/trigraph/benchmark/results/iguana/wgpb4-iguana-t1/jena/queries"
+          format: "folder"
+          order: "linear"
+        timeout: 30s
+        connection: "jena"
+        requestType: post url-enc query
+        acceptHeader: "application/sparql-results+json"
+        parseResults: false
+        completionTarget:
+          number: 10
+storages:
+  - type: "csv file"
+    directory: "HOME/trigraph/benchmark/results/iguana/wgpb4-iguana-t1/jena/results"

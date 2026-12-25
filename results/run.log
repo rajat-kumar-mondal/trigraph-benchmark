@@ -1,0 +1,58 @@
+2026-12-15 15:42:54 start, open file limit 65536, limit 30 s, trigraph2 home HOME/trigraph/trigraph-0.2.31, source 0b7ed92c2aba8585, wheel 60b411863e11dcee, version 0.2.31 threads 12 default memory MB 16384
+2026-12-15 15:42:54 harness: a3de55e09448 361751f8d5aa 2f3b4d7d1112 993969518f2e bd297fab4800 6f8571c01f33 
+2026-12-15 15:42:54 corrected adapters: 2a25dfe281bd ca88b47a68a6 
+2026-12-15 15:42:54 IGUANA: jar 935d73dc5c7dca80, iguana_session.py c21fb00181fb, openjdk version "21.0.13" 2026-10-20 LTS
+2026-12-15 15:42:54 queries: ef12b6bdf905a62a queries/wgpb-85c.jsonl, 85 queries
+2026-12-15 15:43:22 data: 18f4820e1ca23de0 HOME/trigraph/benchmark/data/wgpb/wikidata-wcg-filtered.valid.nt
+2026-12-15 15:43:23 machine: Apple M2 Max, 12 cores, 64 GB, macOS 15.2, load { 2.59 2.87 2.73 }
+2026-12-15 15:43:23 photo analysis service paused (STOP) for the run
+2026-12-15 15:43:23 the database of oxigraph from the third run is moved to stores/oxigraph/db-wgpb3/wgpb
+2026-12-15 15:43:23 the database of fluree from the third run is moved to stores/fluree/db-wgpb3/wgpb
+2026-12-15 15:43:23 the database of trigraph2 from the third run is moved to stores/trigraph2/db-wgpb3/wgpb
+2026-12-15 15:43:23 busiest: 38.8% 137 MB WindowServer; 25.4% 203 MB Brave; 21.1% 152 MB Brave; 4.3% 3 MB sysmond; 
+2026-12-15 15:43:23 load start
+2026-12-15 15:43:23 loading: oxigraph fluree trigraph2
+2026-12-15 15:52:04 load done
+2026-12-15 15:52:04 stores in the sessions: oxigraph:stores/oxigraph/db/wgpb jena:stores/jena/db/wgpb qlever:stores/qlever/db/wgpb virtuoso:stores/virtuoso/db/wgpb rdf4j:stores/rdf4j/db/wgpb fluree:stores/fluree/db/wgpb millenniumdb:stores/millenniumdb/db/wgpb qendpoint:stores/qendpoint/db/wgpb blazegraph:stores/blazegraph/db/wgpb trigraph2:stores/trigraph2/db/wgpb
+2026-12-15 15:52:04 rest 10 min before session 1
+2026-12-15 16:03:04 quiet: load 1.40
+2026-12-15 16:03:04 session 1 start, load { 1.40 1.86 2.45 }, busiest: 41.1% 137 MB WindowServer; 32.5% 203 MB Brave; 24.9% 150 MB Brave; 0.7% 27 MB bluetoothd; 
+2026-12-15 16:20:37 session 1 done
+2026-12-15 16:20:37 SESSION-1-DONE
+2026-12-15 16:20:37 rest 10 min before IGUANA session s1
+2026-12-15 16:35:37 not quiet after 5 minutes: load { 1.87 1.99 2.21 }; going on, the state is recorded
+2026-12-15 16:35:37 IGUANA session s1 start, load { 1.87 1.99 2.21 }, busiest: 40.5% 137 MB WindowServer; 25.1% 203 MB Brave; 24.2% 151 MB Brave; 5.3% 8 MB top; 
+2026-12-15 16:51:31 IGUANA session s1 done
+2026-12-15 16:51:31 IGUANA-s1-DONE
+2026-12-15 16:51:31 rest 10 min before session 2
+2026-12-15 17:06:31 not quiet after 5 minutes: load { 1.78 2.14 2.34 }; going on, the state is recorded
+2026-12-15 17:06:31 session 2 start, load { 1.78 2.14 2.34 }, busiest: 40.3% 137 MB WindowServer; 30.0% 203 MB Brave; 26.6% 151 MB Brave; 2.1% 328 MB Brave; 
+2026-12-15 17:23:34 session 2 done
+2026-12-15 17:23:34 SESSION-2-DONE
+2026-12-15 17:23:34 rest 10 min before IGUANA session s2
+2026-12-15 17:34:04 quiet: load 1.14
+2026-12-15 17:34:04 IGUANA session s2 start, load { 1.14 1.90 2.32 }, busiest: 40.1% 138 MB WindowServer; 27.6% 203 MB Brave; 26.6% 151 MB Brave; 1.1% 13 MB mdworker_shared; 
+2026-12-15 17:50:17 IGUANA session s2 done
+2026-12-15 17:50:17 IGUANA-s2-DONE
+2026-12-15 17:50:18 rest 10 min before session 3
+2026-12-15 18:05:18 not quiet after 5 minutes: load { 2.15 1.93 2.16 }; going on, the state is recorded
+2026-12-15 18:05:18 session 3 start, load { 2.15 1.93 2.16 }, busiest: 39.6% 138 MB WindowServer; 26.7% 151 MB Brave; 26.5% 203 MB Brave; 0.7% 17 MB mDNSResponder; 
+2026-12-15 18:22:05 session 3 done
+2026-12-15 18:22:05 SESSION-3-DONE
+2026-12-15 18:22:05 rest 10 min before IGUANA session s3
+2026-12-15 18:37:05 not quiet after 5 minutes: load { 1.27 1.69 2.01 }; going on, the state is recorded
+2026-12-15 18:37:05 IGUANA session s3 start, load { 1.27 1.69 2.01 }, busiest: 39.2% 138 MB WindowServer; 28.9% 204 MB Brave; 27.7% 152 MB Brave; 0.9% 36 MB com.apple.DriverKit-AppleBCMWLAN; 
+2026-12-15 18:53:12 IGUANA session s3 done
+2026-12-15 18:53:12 IGUANA-s3-DONE
+2026-12-15 18:53:12 rest 10 min before the one-thread session
+2026-12-15 19:04:42 quiet: load 1.22
+2026-12-15 19:04:42 one-thread session start, load { 1.22 1.89 2.29 }, busiest: 41.4% 139 MB WindowServer; 34.3% 204 MB Brave; 25.9% 151 MB Brave; 9.6% 4 MB top; 
+2026-12-15 19:22:31 one-thread session done
+2026-12-15 19:22:31 rest 10 min before IGUANA session t1
+2026-12-15 19:35:31 quiet: load 1.37
+2026-12-15 19:35:31 IGUANA session t1 start, load { 1.37 1.55 1.80 }, busiest: 1.1% 59 MB Brave; 1.1% 179 MB Brave; 0.9% 337 MB Brave; 0.2% 26 MB bluetoothd; 
+2026-12-15 19:55:08 IGUANA session t1 done
+2026-12-15 19:55:08 IGUANA-t1-DONE
+2026-12-15 19:55:08 photo analysis service let go on (CONT)
+2026-12-15 19:55:08 reports written
+2026-12-15 19:55:08 BENCH-DONE

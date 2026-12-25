@@ -1,0 +1,39 @@
+datasets:
+  - name: "data"
+connections:
+  - name: "qlever"
+    endpoint: "http://localhost:7001/"
+    dataset: "data"
+tasks:
+  - type: stresstest
+    warmupWorkers:
+      - type: SPARQLProtocolWorker
+        number: 1
+        queries:
+          path: "HOME/trigraph/benchmark/results/iguana/wgpb4-iguana-s3/qlever/queries"
+          format: "folder"
+          order: "linear"
+        timeout: 30s
+        connection: "qlever"
+        requestType: post url-enc query
+        acceptHeader: "application/sparql-results+json"
+        parseResults: false
+        completionTarget:
+          number: 1
+    workers:
+      - type: SPARQLProtocolWorker
+        number: 1
+        queries:
+          path: "HOME/trigraph/benchmark/results/iguana/wgpb4-iguana-s3/qlever/queries"
+          format: "folder"
+          order: "linear"
+        timeout: 30s
+        connection: "qlever"
+        requestType: post url-enc query
+        acceptHeader: "application/sparql-results+json"
+        parseResults: false
+        completionTarget:
+          number: 10
+storages:
+  - type: "csv file"
+    directory: "HOME/trigraph/benchmark/results/iguana/wgpb4-iguana-s3/qlever/results"

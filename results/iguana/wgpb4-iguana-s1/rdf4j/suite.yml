@@ -1,0 +1,39 @@
+datasets:
+  - name: "data"
+connections:
+  - name: "rdf4j"
+    endpoint: "http://127.0.0.1:8080/rdf4j-server/repositories/wgpb"
+    dataset: "data"
+tasks:
+  - type: stresstest
+    warmupWorkers:
+      - type: SPARQLProtocolWorker
+        number: 1
+        queries:
+          path: "HOME/trigraph/benchmark/results/iguana/wgpb4-iguana-s1/rdf4j/queries"
+          format: "folder"
+          order: "linear"
+        timeout: 30s
+        connection: "rdf4j"
+        requestType: post url-enc query
+        acceptHeader: "application/sparql-results+json"
+        parseResults: false
+        completionTarget:
+          number: 1
+    workers:
+      - type: SPARQLProtocolWorker
+        number: 1
+        queries:
+          path: "HOME/trigraph/benchmark/results/iguana/wgpb4-iguana-s1/rdf4j/queries"
+          format: "folder"
+          order: "linear"
+        timeout: 30s
+        connection: "rdf4j"
+        requestType: post url-enc query
+        acceptHeader: "application/sparql-results+json"
+        parseResults: false
+        completionTarget:
+          number: 10
+storages:
+  - type: "csv file"
+    directory: "HOME/trigraph/benchmark/results/iguana/wgpb4-iguana-s1/rdf4j/results"
